@@ -1,0 +1,416 @@
+
+/* =========================
+   GLOBAL STYLE
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --bg: #0D1117;
+    --card: #161B22;
+    --primary: #39D98A;
+    --secondary: #A78BFA;
+    --text: #E6EDF3;
+    --muted: #8B949E;
+    --border: #30363D;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    width: 100%;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(13, 17, 23, 0.95);
+    border-bottom: 1px solid var(--border);
+    backdrop-filter: blur(10px);
+}
+
+.logo {
+    font-family: 'Fira Code', monospace;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+.navbar nav {
+    display: flex;
+    gap: 25px;
+}
+
+.navbar nav a {
+    font-size: 13px;
+    color: var(--muted);
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: var(--primary);
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: 85vh;
+    padding: 100px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.subtitle,
+.section-label {
+    color: var(--primary);
+    font-family: 'Fira Code', monospace;
+    font-size: 14px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 6vw, 65px);
+    margin: 15px 0 5px;
+}
+
+.hero h1 span,
+.section-title span {
+    color: var(--primary);
+}
+
+.hero h2 {
+    color: var(--secondary);
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.description {
+    color: var(--muted);
+    max-width: 520px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-outline {
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: #0D1117;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background: #2dbd77;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border: 1px solid var(--primary);
+    color: var(--primary);
+}
+
+.btn-outline:hover {
+    background: var(--primary);
+    color: var(--bg);
+}
+
+.hero-image {
+    width: 300px;
+    height: 300px;
+    border: 3px solid var(--primary);
+    border-radius: 50%;
+    padding: 8px;
+    box-shadow: 0 0 30px rgba(57, 217, 138, 0.15);
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* =========================
+   GENERAL SECTION
+========================= */
+
+.section {
+    padding: 90px 10%;
+}
+
+.section-title {
+    font-size: 35px;
+    margin: 10px 0 35px;
+}
+
+.about-content {
+    background: var(--card);
+    padding: 30px;
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--primary);
+    border-radius: 8px;
+    color: var(--muted);
+}
+
+/* =========================
+   SKILLS
+========================= */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.skill-card {
+    padding: 25px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    text-align: center;
+    font-family: 'Fira Code', monospace;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+    transform: translateY(-5px);
+}
+
+/* =========================
+   PROJECTS
+========================= */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.project-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--primary);
+}
+
+.project-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.project-info {
+    padding: 20px;
+}
+
+.project-info h3 {
+    margin-bottom: 10px;
+}
+
+.project-info p {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 15px;
+}
+
+.project-info span {
+    display: block;
+    color: var(--secondary);
+    font-size: 12px;
+    font-family: 'Fira Code', monospace;
+    margin-bottom: 15px;
+}
+
+.project-info a {
+    color: var(--primary);
+    font-size: 13px;
+}
+
+/* =========================
+   EXPERIENCE
+========================= */
+
+.experience-card {
+    background: var(--card);
+    padding: 30px;
+    border-left: 3px solid var(--primary);
+    border-radius: 8px;
+    border-top: 1px solid var(--border);
+    border-right: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.experience-card h3 {
+    color: var(--primary);
+}
+
+.company {
+    color: var(--secondary);
+}
+
+.date {
+    color: var(--muted);
+    font-size: 13px;
+    margin: 10px 0;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact-content {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 30px;
+}
+
+.contact-content p {
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+
+.contact-content a {
+    display: block;
+    color: var(--primary);
+    margin: 12px 0;
+}
+
+.contact-content a:hover {
+    color: var(--secondary);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    padding: 25px;
+    text-align: center;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 13px;
+}
+
+footer span {
+    color: var(--primary);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .hero {
+        padding: 70px 6%;
+    }
+
+    .hero-image {
+        width: 220px;
+        height: 220px;
+    }
+
+    .section {
+        padding: 65px 6%;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .skills-grid,
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar nav {
+        gap: 10px;
+    }
+
+    .navbar nav a {
+        font-size: 11px;
+    }
+}
